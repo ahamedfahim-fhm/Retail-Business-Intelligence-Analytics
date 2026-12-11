@@ -28,6 +28,7 @@ End-to-end Indian e-commerce analytics project using Python, SQL, R and Tableau.
 - Returns analysis
 - Business recommendations
 ![Retail Business Intelligence Dashboard](05_Tableau/Retail_Business_Intelligence_Dashboard.png)
+<img width="1365" height="767" alt="Retail_Business_Intelligence_Dashboard png" src="https://github.com/user-attachments/assets/01546acb-11b2-4049-aae0-0470ba17574c" />
 
 ## Project Status
 
